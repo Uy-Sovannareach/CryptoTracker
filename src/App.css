@@ -1,0 +1,197 @@
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.content-card {
+  width: min(960px, 100%);
+  background: #ffffff;
+  border: 1px solid #d8dee8;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  padding: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #0f172a;
+}
+
+.header p {
+  margin: 8px 0 0;
+  color: #475569;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 18px 0;
+}
+
+.search-label {
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+.toolbar input {
+  flex: 1;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+
+.toolbar button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #0ea5e9;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.toolbar button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.meta {
+  margin: 8px 0 12px;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.status {
+  margin: 12px 0;
+  color: #334155;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+tbody tr {
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+.active-row {
+  background: #eff6ff;
+}
+
+th {
+  color: #334155;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.coin-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.coin-cell img {
+  width: 22px;
+  height: 22px;
+}
+
+.coin-cell small {
+  color: #64748b;
+}
+
+.up {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.down {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.chart-card {
+  margin-top: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fcfdff;
+}
+
+.chart-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.svg-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.svg-wrap svg {
+  width: 100%;
+  min-width: 560px;
+  height: 240px;
+  display: block;
+}
+
+.chart-line {
+  fill: none;
+  stroke: #0ea5e9;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.chart-meta {
+  margin: 10px 0 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 12px;
+  }
+
+  .content-card {
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  .toolbar {
+    flex-wrap: wrap;
+  }
+
+  .search-label {
+    width: 100%;
+  }
+}
